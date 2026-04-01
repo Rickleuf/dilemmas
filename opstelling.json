@@ -4,12 +4,12 @@
     "naam": "🔥 Volle Bak Escalatie (4-3-3)",
     "beschrijving": "Voor als de avond he-le-maal uit de hand mag lopen. Aanvallend voetbal, veel slokken.",
     "basis": {
-      "gk": "Adt-Krat",
-      "def": ["Koffer-Bluf", "Bier-Bom", "Reactie-Adje", "Kamelenrace"],
-      "mid": ["Mijnenveld", "Kratten-Toren", "Hamertje Tik"],
-      "atk": ["Dispuuts-Dilemma's", "Bussen", "Mexxen"]
+      "gk": "Kamelenracen",
+      "def": ["Rene Le bak", "Ramen", "Kastje", "Kudtje"],
+      "mid": ["bussen", "Mexxen", "100e"],
+      "atk": ["Electric", "30e", "Vingeren"]
     },
-    "wissels": ["Kingsen", "Galgje", "Stef Stuntpiloot", "Kaartenhuis"]
+    "wissels": ["Kingsen", "Mijnenveld", "Boer zoekt vrouw", "Blufpoker", "Beerpong"]
   },
   {
     "id": "inkakker",
