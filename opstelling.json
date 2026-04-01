@@ -1,0 +1,26 @@
+[
+  {
+    "id": "escalatie",
+    "naam": "🔥 Volle Bak Escalatie (4-3-3)",
+    "beschrijving": "Voor als de avond he-le-maal uit de hand mag lopen. Aanvallend voetbal, veel slokken.",
+    "basis": {
+      "gk": "Adt-Krat",
+      "def": ["Koffer-Bluf", "Bier-Bom", "Reactie-Adje", "Kamelenrace"],
+      "mid": ["Mijnenveld", "Kratten-Toren", "Hamertje Tik"],
+      "atk": ["Dispuuts-Dilemma's", "Bussen", "Mexxen"]
+    },
+    "wissels": ["Kingsen", "Galgje", "Stef Stuntpiloot", "Kaartenhuis"]
+  },
+  {
+    "id": "inkakker",
+    "naam": "🍻 De Gezellige In-Kakker (4-3-3)",
+    "beschrijving": "Lekker rustig aan tafel zitten, beetje lullen, weinig fysieke inspanning.",
+    "basis": {
+      "gk": "Water",
+      "def": ["Dispuuts-Dilemma's", "Zeg Geen Ja/Nee", "Galgje", "Hints"],
+      "mid": ["Koffer-Bluf", "Kamelenrace", "Bier-Bom"],
+      "atk": ["Mijnenveld", "Hamertje Tik", "Kaartenhuis"]
+    },
+    "wissels": ["Kratten-Toren", "Reactie-Adje", "Tafeltennis"]
+  }
+]
