@@ -6,7 +6,7 @@
     "basis": {
       "gk": "Kamelenracen",
       "def": ["Rene Le bak", "Ramen", "Kastje", "Kudtje"],
-      "mid": ["bussen", "Mexxen", "100e"],
+      "mid": ["100e", "Mexxen", "bussen"],
       "atk": ["Electric", "30e", "Vingeren"]
     },
     "wissels": ["Kingsen", "Mijnenveld", "Boer zoekt vrouw", "Blufpoker", "Beerpong"]
