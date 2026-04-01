@@ -3,6 +3,7 @@
     "id": "escalatie",
     "naam": "🔥 Volle Bak Escalatie (4-3-3)",
     "beschrijving": "Voor als de avond he-le-maal uit de hand mag lopen. Aanvallend voetbal, veel slokken.",
+    "captain": "Mexxen",
     "basis": {
       "gk": "Kamelenracen",
       "def": ["Rene Le bak", "Ramen", "Kastje", "Kudtje"],
@@ -15,6 +16,7 @@
     "id": "inkakker",
     "naam": "🍻 De Gezellige In-Kakker (4-3-3)",
     "beschrijving": "Lekker rustig aan tafel zitten, beetje lullen, weinig fysieke inspanning.",
+    "captain": "Mexxen",
     "basis": {
       "gk": "Water",
       "def": ["Dispuuts-Dilemma's", "Zeg Geen Ja/Nee", "Galgje", "Hints"],
